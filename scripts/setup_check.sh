@@ -39,3 +39,4 @@ fi
 
 # 5. Print a footer line
 echo "========================================"
+echo "All setup checks completed successfully!"
